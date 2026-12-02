@@ -62,8 +62,8 @@ Catcher:
 <img width="634" height="523" alt="Screenshot 2026-10-20 at 8 21 00 PM" src="https://github.com/user-attachments/assets/278c7177-07f4-4d41-bf0f-a94aa7c47d48" />
 
 ## BOM
-| Part | Qty | Supplier | Cost/item | Total Cost | Link |
-|:---|:---|:---|:---|:---|:---|
+| Part | Qty | Supplier | Cost/item | Total Cost | 
+|:---|:---|:---|:---|:---|
 | U Curve | 1 | [Local 3D Printing](https://local3dprinting.com/quote/f3a834ef7073149b916c265271bb2a874fd6c7b2de2416a4) | $3.22 | $3.22 | 
 | Track | 1 | [Local 3D Printing](https://local3dprinting.com/quote/f3a834ef7073149b916c265271bb2a874fd6c7b2de2416a4) | $0.95 | $0.95 | 
 | Catcher | 1 | [Local 3D Printing](https://local3dprinting.com/quote/f3a834ef7073149b916c265271bb2a874fd6c7b2de2416a4) | $0.72 | $0.72 | 
