@@ -74,7 +74,7 @@ Catcher:
 | Funnel & Staircase | 1 | [Local 3D Printing](https://local3dprinting.com/quote/f3a834ef7073149b916c265271bb2a874fd6c7b2de2416a4) | $10.41 | $10.41 | 
 | U Curve 2 | 1 | [Local 3D Printing](https://local3dprinting.com/quote/f3a834ef7073149b916c265271bb2a874fd6c7b2de2416a4) | $2.54 | $2.54 | 
 | Curvy | 1 | [Local 3D Printing](https://local3dprinting.com/quote/f3a834ef7073149b916c265271bb2a874fd6c7b2de2416a4) | $4.84 | $4.84 | 
-| Estimated total shipping |  |  |  | $3.51 |  |
-| **Total** |  |  |  | **$43.85** |  |
+| Estimated total shipping |  |  |  | $3.51 |  
+| **Total** |  |  |  | **$43.85** |  
 
 Thanks for reading!
