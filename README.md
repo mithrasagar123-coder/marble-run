@@ -63,17 +63,17 @@ Catcher:
 
 ## BOM
 | Part | Qty | Supplier | Cost/item | Total Cost | Link |
-|:---|:---|:---|:---|:---|:---|
-| U Curve | 1 | Local 3D Printing | $3.22 | $3.22 | https://local3dprinting.com/quote/f3a834ef7073149b916c265271bb2a874fd6c7b2de2416a4 |
-| Track | 1 | Local 3D Printing | $0.95 | $0.95 | https://local3dprinting.com/quote/f3a834ef7073149b916c265271bb2a874fd6c7b2de2416a4 |
-| Catcher | 1 | Local 3D Printing | $0.72 | $0.72 | https://local3dprinting.com/quote/f3a834ef7073149b916c265271bb2a874fd6c7b2de2416a4 |
-| Track 2 | 1 | Local 3D Printing | $0.80 | $0.80 | https://local3dprinting.com/quote/f3a834ef7073149b916c265271bb2a874fd6c7b2de2416a4 |
-| Base | 1 | Local 3D Printing | $14.87 | $14.87 | https://local3dprinting.com/quote/f3a834ef7073149b916c265271bb2a874fd6c7b2de2416a4 |
-| Marble | 1 | Local 3D Printing | $0.42 | $0.42 | https://local3dprinting.com/quote/f3a834ef7073149b916c265271bb2a874fd6c7b2de2416a4 |
-| Funnel Top | 1 | Local 3D Printing | $1.57 | $1.57 | https://local3dprinting.com/quote/f3a834ef7073149b916c265271bb2a874fd6c7b2de2416a4 |
-| Funnel & Staircase | 1 | Local 3D Printing | $10.41 | $10.41 | https://local3dprinting.com/quote/f3a834ef7073149b916c265271bb2a874fd6c7b2de2416a4 |
-| U Curve 2 | 1 | Local 3D Printing | $2.54 | $2.54 | https://local3dprinting.com/quote/f3a834ef7073149b916c265271bb2a874fd6c7b2de2416a4 |
-| Curvy | 1 | Local 3D Printing | $4.84 | $4.84 | https://local3dprinting.com/quote/f3a834ef7073149b916c265271bb2a874fd6c7b2de2416a4 |
+|:---|:---|:---|:---|:---|
+| U Curve | 1 | [Local 3D Printing](https://local3dprinting.com/quote/f3a834ef7073149b916c265271bb2a874fd6c7b2de2416a4) | $3.22 | $3.22 | 
+| Track | 1 | [Local 3D Printing](https://local3dprinting.com/quote/f3a834ef7073149b916c265271bb2a874fd6c7b2de2416a4) | $0.95 | $0.95 | 
+| Catcher | 1 | [Local 3D Printing](https://local3dprinting.com/quote/f3a834ef7073149b916c265271bb2a874fd6c7b2de2416a4) | $0.72 | $0.72 | 
+| Track 2 | 1 | [Local 3D Printing](https://local3dprinting.com/quote/f3a834ef7073149b916c265271bb2a874fd6c7b2de2416a4) | $0.80 | $0.80 | 
+| Base | 1 | [Local 3D Printing](https://local3dprinting.com/quote/f3a834ef7073149b916c265271bb2a874fd6c7b2de2416a4) | $14.87 | $14.87 | 
+| Marble | 1 | [Local 3D Printing](https://local3dprinting.com/quote/f3a834ef7073149b916c265271bb2a874fd6c7b2de2416a4) | $0.42 | $0.42 | 
+| Funnel Top | 1 | [Local 3D Printing](https://local3dprinting.com/quote/f3a834ef7073149b916c265271bb2a874fd6c7b2de2416a4) | $1.57 | $1.57 | 
+| Funnel & Staircase | 1 | [Local 3D Printing](https://local3dprinting.com/quote/f3a834ef7073149b916c265271bb2a874fd6c7b2de2416a4) | $10.41 | $10.41 | 
+| U Curve 2 | 1 | [Local 3D Printing](https://local3dprinting.com/quote/f3a834ef7073149b916c265271bb2a874fd6c7b2de2416a4) | $2.54 | $2.54 | 
+| Curvy | 1 | [Local 3D Printing](https://local3dprinting.com/quote/f3a834ef7073149b916c265271bb2a874fd6c7b2de2416a4) | $4.84 | $4.84 | 
 | Estimated total shipping |  |  |  | $3.51 |  |
 | **Total** |  |  |  | **$43.85** |  |
 
